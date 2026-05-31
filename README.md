@@ -17,7 +17,7 @@ high-quality **LANCZOS** filter — exactly what Twitch expects on upload.
 
 ## Usage (no install needed)
 
-1. Download **`dist/TwitchImageTool.exe`** and double-click it.
+1. Download the exe from releases and double-click it.
 2. Click **Select image…** (PNG, JPG, GIF, WEBP, …).
 3. Tick the sizes you want (**Emotes** and/or **Badges**).
 4. For non-square images, pick how to handle them:
