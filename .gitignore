@@ -1,0 +1,10 @@
+# PyInstaller / Python build artifacts
+build/
+__pycache__/
+*.spec
+*.pyc
+
+# Keep the built exe in dist/ (we want it on GitHub),
+# but ignore everything else PyInstaller may drop there.
+dist/*
+!dist/TwitchImageTool.exe
